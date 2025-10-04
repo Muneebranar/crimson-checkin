@@ -185,7 +185,7 @@ const AdminPanel = () => {
                               id="logoUrl"
                               value={formData.logoUrl}
                               onChange={(e) => setFormData({ ...formData, logoUrl: e.target.value })}
-                              placeholder="https://example.com/logo.png"
+                              placeholder="https://"
                               required
                               className="bg-input border-border"
                             />

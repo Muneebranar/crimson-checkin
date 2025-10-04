@@ -107,7 +107,7 @@ const Index = () => {
         {/* Footer Info */}
         <div className="mt-16 text-center">
           <p className="text-sm text-muted-foreground">
-            🔒 Demo mode - Data stored in browser localStorage
+            🔒  Data stored in browser localStorage
           </p>
         </div>
       </div>

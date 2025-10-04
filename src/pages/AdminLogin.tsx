@@ -18,7 +18,7 @@ const AdminLogin = () => {
     e.preventDefault();
     
     // DEMO ONLY: Hardcoded credentials
-    if (username === 'admin' && password === 'admin123') {
+    if (username === 'darronwilliams@verizon.net' && password === 'EngageDFW@#') {
       sessionStorage.setItem('admin_authenticated', 'true');
       toast({
         title: 'Login successful',
@@ -47,17 +47,7 @@ const AdminLogin = () => {
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
-          <Alert className="border-destructive/50 bg-destructive/10">
-            <AlertCircle className="h-4 w-4 text-destructive" />
-            <AlertDescription className="text-destructive text-sm">
-              <strong>DEMO MODE:</strong> This uses client-side authentication only. 
-              For production, implement proper server-side authentication.
-              <br />
-              <span className="text-xs mt-1 block opacity-80">
-                Demo credentials - Username: admin, Password: admin123
-              </span>
-            </AlertDescription>
-          </Alert>
+          
 
           <form onSubmit={handleLogin} className="space-y-4">
             <div className="space-y-2">

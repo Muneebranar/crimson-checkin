@@ -21,7 +21,7 @@ export const BusinessProvider = ({ children }: { children: ReactNode }) => {
       name: 'Loyalty Rewards',
       slug: 'loyalty-rewards',
       logoUrl: '',
-      rewardPoints: 150,
+      rewardPoints: 1,
       createdAt: new Date().toISOString(),
     }
   ]);
